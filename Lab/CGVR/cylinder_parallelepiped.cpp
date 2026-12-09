@@ -32,6 +32,7 @@ void drawCylinder() {
        glEnd();
 }
 
+
 void drawRectangle(int x1, int x2, int y1, int y2) {
        glBegin(GL_LINE_LOOP);
               glVertex2f(x1, y1);

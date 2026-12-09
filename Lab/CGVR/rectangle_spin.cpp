@@ -16,16 +16,16 @@ void display() {
 
        glBegin(GL_POLYGON);
               glColor3f(1, 0, 0);
-              glVertex2f(-150, -150);
+              glVertex2f(-175, -150);
 
               glColor3f(0, 1, 0);
-              glVertex2f(-150, 150);
+              glVertex2f(-175, 150);
 
               glColor3f(0, 0, 1);
-              glVertex2f(150, 150);
+              glVertex2f(175, 150);
 
               glColor3f(1, 1, 0);
-              glVertex2f(150, -150);
+              glVertex2f(175, -150);
        glEnd();
 
        glutSwapBuffers();
